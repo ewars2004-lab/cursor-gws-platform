@@ -1,0 +1,8 @@
+.local/
+*.pickle
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+credentials.local.md

@@ -1,0 +1,27 @@
+---
+description: GWS プラットフォーム北極星 — 全リポ共通・cursor-gws-platform が正本
+alwaysApply: true
+---
+
+## 北極星
+
+目的は **ワークスペース全体の GWS 二重アカウント基盤**（ローカル + Cloud）。
+
+**正本リポ:** `~/Projects/cursor-gws-platform`（WBS-cloud ではない）
+
+仕様: `docs/GWS_NORTH_STAR.md`
+
+## 完了条件
+
+- ローカル: `bash scripts/gws-verify-workspace.sh` が OK
+- Cloud: Dashboard Secrets 済み + `verify-gws-cloud.sh` が OK
+
+## 禁止
+
+- WBS-cloud を GWS スクリプト正本として案内しない
+- Dashboard コピペ・pbpaste をユーザーに依頼（Tier3 のみ）
+- Cloud Agent を勝手に複数本起動
+
+## 入口
+
+チャット: **GWS環境整えて** → `gws-platform` Skill
